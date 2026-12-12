@@ -1,0 +1,160 @@
+{
+  "revision": "sphingolipid-gm3-hg4-20261209-r9",
+  "previous_application_revision": "sphingolipid-gpst-structural-20261209-r8",
+  "parent_checkpoint": {
+    "path": "config/scientific_revision_gpst_structural_20261209.json",
+    "sha256": "e428ab0f40c690cdd17fe9da1dd02d1aef80d8f1fec2fe5c3f333fa368b9e8be"
+  },
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "6eadd66fbc44a9467ff61ad8a2aa2351cba9b4ad890d3d2c77a04501284df391"
+  },
+  "rules_sha256": "5fdf4e93c58c7124793883792bb3bdc2bd7ae86b50449cc00d26fa96a4d9625d",
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/engine.py": "e039abeced479aa32e83a8a5e99c7c51762ebdd4b0ab047cb05b1b014503057d",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "fa2a4f2eb4000f0c04810ad8fd5fc3aa8093ffb1cd700d3d943603b3ed68f946",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "703657424fc452de3b6ef4050c7c48e5eeb6b418d72406a648f7761140651df5",
+    "scripts/build_gm3_protonated_hg_library.py": "b36bd5f9a714feec1af0dd1b07e7c4307cb76696ced0c035c7b62e3c1a3a9086"
+  },
+  "protonated_gm3": {
+    "fragment_reference": "https://doi.org/10.1021/acsomega.1c07070",
+    "headgroup_pool": [
+      {
+        "ion": "Z0",
+        "library_name": "M+H-C11H17NO8-2Hex-H2O"
+      },
+      {
+        "ion": "Z1",
+        "library_name": "M+H-C11H17NO8-1Hex-H2O"
+      },
+      {
+        "ion": "Neu5Ac",
+        "library_name": "[Neu5Ac+H-H2O]+",
+        "theoretical_mz": 292.1027
+      },
+      {
+        "ion": "Neu5Ac-H2O",
+        "library_name": "[Neu5Ac+H-2H2O]+",
+        "theoretical_mz": 274.0921
+      }
+    ],
+    "policy": "Match two distinct peaks in the four-channel pool, including Z0 or Z1. Chain confirmation continues to require its independent evidence.",
+    "edited_positive_msp_records": 1320
+  },
+  "human_validation": {
+    "repository": "https://glycopost.glycosmos.org/entry/GPST000446",
+    "author_reference": "https://doi.org/10.1093/glycob/cwaf022",
+    "precursor_ppm": 25,
+    "fragment_ppm": 50,
+    "source_files": 13,
+    "native_ms2_scans": 13988,
+    "raw_control_scan_count": 131,
+    "raw_author_peak_linked_gm3_spectra": 16,
+    "curation_and_replay_share_dataset": true,
+    "previous_comparable": {
+      "all": {
+        "references": 130,
+        "recalled": 73,
+        "stages": {
+          "2": 19,
+          "3": 38,
+          "6": 73
+        }
+      },
+      "acidic": {
+        "references": 110,
+        "recalled": 60,
+        "stages": {
+          "2": 13,
+          "3": 37,
+          "6": 60
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 87,
+        "recalled": 39,
+        "stages": {
+          "2": 11,
+          "3": 37,
+          "6": 39
+        }
+      }
+    },
+    "current_comparable": {
+      "all": {
+        "references": 130,
+        "recalled": 74,
+        "stages": {
+          "2": 19,
+          "3": 37,
+          "6": 74
+        }
+      },
+      "acidic": {
+        "references": 110,
+        "recalled": 61,
+        "stages": {
+          "2": 13,
+          "3": 36,
+          "6": 61
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 87,
+        "recalled": 40,
+        "stages": {
+          "2": 11,
+          "3": 36,
+          "6": 40
+        }
+      }
+    },
+    "newly_recalled_reference": {
+      "key": [
+        "GM3",
+        42,
+        1,
+        2
+      ],
+      "native_scan": "AD74_Temporal_1uL:2971928",
+      "adduct": "[M+H]+",
+      "precursor_mz": 1265.8428045622786,
+      "theoretical_precursor_mz": 1265.8456353540512,
+      "observed_Z0_mz": 632.6440036317222,
+      "observed_Z1_mz": 794.6843097664996,
+      "score": 66.124,
+      "identification_level": "sum composition"
+    },
+    "previous_recalled_reference_losses": 0,
+    "previously_missed_gangliosides_without_precursor_aligned_ms2": 25,
+    "qualified_reference_peak_search": "Search the native spectra in the reported peak with charge, measured MS1 and isotope checks.",
+    "library_roundtrip_record_counts": {
+      "positive": 753576,
+      "negative": 348895
+    },
+    "author_feature_audit_sha256": "414c2a7ade5e283eade0f58131afc19861670a6ef31a7f9bffae71b5987e0eaf",
+    "raw_hg_frequency_sha256": "0e92a8376e3221ce4ab83407c055aedc1c27cdff9349bb2f7aece18a3ef70e8d",
+    "control_sha256": "16468fd2e8e8b38eae2200031fd6c6244a714d23d1f00a557b4a5066b74faacb",
+    "current_packaged_replay_sha256": "d7e725aef528c3c24f731d059112b61eef4f2ee3efbede2fef21c8cebdff5057"
+  }
+}

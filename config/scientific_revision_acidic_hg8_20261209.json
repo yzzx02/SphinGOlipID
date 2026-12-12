@@ -1,0 +1,523 @@
+{
+  "revision": "sphingolipid-acidic-hg8-20261209-r7",
+  "previous_application_revision": "sphingolipid-cer-acidic-evidence-20261209-r6",
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "parent_checkpoint": {
+    "path": "config/scientific_revision_cer_acidic_evidence_20261209.json",
+    "sha256": "44b7da2ed650210caa5a2a97fab362439ccce9f42979251608b30d39f7ad8169"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "f7e2f5c9ddd0a727fdbea374a011158b2a667faa2f48a44b060bf1f29be34b57"
+  },
+  "rules_sha256": "c0a746c9cfbe0c9cd5f9a4d1edd0d771587c29cfea223fc33fd47f63f249efc7",
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/engine.py": "39d1336828ff6bbded20c685191bfedb353d566430449a42c8462232be3722d5",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "9ebbe6254177b8084364f32d85898290ab5573a45a0b1bf48c4a7dd39dba272a",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "5e05dcaad62e72c479e3dc4d692ec3b1e0dbb0d12077f2d0e8ed56938c8e0ef9",
+    "scripts/build_acidic_hg8_library.py": "16ee0176724ad6f246f2efe1e2e54a0c81724eed950cb0e9c3eddea2e1c84c5f"
+  },
+  "headgroup_evidence": {
+    "dataset": "GlycoPOST GPST000446",
+    "scan_count": 521,
+    "scan_adduct_associations": 525,
+    "reference_compositions": 53,
+    "selection": "Rank recurring channels by composition hit fraction and the median of per-composition median raw base-peak-relative intensities. Require independent subclass markers.",
+    "composition_audit_sha256": "7b9d6b765212b36a4d201cb2b49d55c83699feee687cb92dedb02a3ea67bf2ea",
+    "observed_ion_measurements_sha256": "aae9c18e826f95f3bd5dd5bf8d8c1949d4a1f2bb9f575f465469aa4ae18d7857",
+    "fucosylated_product_evidence": "https://doi.org/10.1021/acs.analchem.4c00077",
+    "fucosylated_policy": "Require independent ceramide anchor, cap-loss Y/Z, NeuAc, and a fucosylated glycan product. The source data have sparse support for the fucose marker.",
+    "profiles": {
+      "GD1": {
+        "anchor_scan_adducts": 127,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 75.66636
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 53.61887
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 89.09998
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 6,
+              "median_relative_intensity_pct": 19.14819
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 26.50914
+            },
+            {
+              "ion": "Y1",
+              "n_compositions_with_ion": 6,
+              "median_relative_intensity_pct": 8.15612
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 27.6666
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 14.84764
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 75.66636
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 53.61887
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 89.09998
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 6,
+              "median_relative_intensity_pct": 19.14819
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 26.50914
+            },
+            {
+              "ion": "Y1",
+              "n_compositions_with_ion": 6,
+              "median_relative_intensity_pct": 8.15612
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 10,
+              "median_relative_intensity_pct": 27.6666
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 14.84764
+            }
+          ]
+        }
+      },
+      "GD3": {
+        "anchor_scan_adducts": 26,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 41.47356
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 100.0
+            },
+            {
+              "ion": "B[Hex1;NeuAc1]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 20.31219
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 2,
+              "median_relative_intensity_pct": 56.55116
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 54.80619
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 2,
+              "median_relative_intensity_pct": 30.01254
+            },
+            {
+              "ion": "Z[Hex2]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 24.42601
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 41.47356
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 100.0
+            },
+            {
+              "ion": "B[Hex1;NeuAc1]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 20.31219
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 2,
+              "median_relative_intensity_pct": 56.55116
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 54.80619
+            },
+            {
+              "ion": "Z[Hex2;NeuAc1]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 17.68687
+            },
+            {
+              "ion": "Z[Hex2]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 24.42601
+            }
+          ]
+        }
+      },
+      "GM1": {
+        "anchor_scan_adducts": 149,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 65.59539
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 19.17137
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 48.21827
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 5,
+              "median_relative_intensity_pct": 4.51637
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 9,
+              "median_relative_intensity_pct": 14.35185
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 30.11533
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 7,
+              "median_relative_intensity_pct": 25.62506
+            },
+            {
+              "ion": "Z[Hex2]",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 20.48895
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 65.59539
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 19.17137
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 48.21827
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 5,
+              "median_relative_intensity_pct": 4.51637
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 9,
+              "median_relative_intensity_pct": 14.35185
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 11,
+              "median_relative_intensity_pct": 30.11533
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 7,
+              "median_relative_intensity_pct": 25.62506
+            },
+            {
+              "ion": "Z[Hex2]",
+              "n_compositions_with_ion": 8,
+              "median_relative_intensity_pct": 20.48895
+            }
+          ]
+        }
+      },
+      "GT1": {
+        "anchor_scan_adducts": 18,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 15.66114
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 94.55433
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 100.0
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 46.41883
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 6.78729
+            },
+            {
+              "ion": "Y1",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 7.90201
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 16.40631
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 2,
+              "median_relative_intensity_pct": 11.21306
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-HexHexNAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 15.66114
+            },
+            {
+              "ion": "B-NeuAc",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 94.55433
+            },
+            {
+              "ion": "B-NeuAc-H2O",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 100.0
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;NeuAc1]",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 46.41883
+            },
+            {
+              "ion": "Y0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 6.78729
+            },
+            {
+              "ion": "Y1",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 7.90201
+            },
+            {
+              "ion": "Z0",
+              "n_compositions_with_ion": 3,
+              "median_relative_intensity_pct": 16.40631
+            },
+            {
+              "ion": "Z1",
+              "n_compositions_with_ion": 2,
+              "median_relative_intensity_pct": 11.21306
+            }
+          ]
+        }
+      },
+      "Gal-Fuc-GD1": {
+        "anchor_scan_adducts": 0,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-HexHexNAc"
+            },
+            {
+              "ion": "B-NeuAc"
+            },
+            {
+              "ion": "B-NeuAc-H2O"
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;Fuc1]"
+            },
+            {
+              "ion": "Y0"
+            },
+            {
+              "ion": "Y[Hex3;HexNAc1;NeuAc2]"
+            },
+            {
+              "ion": "Z0"
+            },
+            {
+              "ion": "Z[Hex3;HexNAc1;NeuAc2]"
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-HexHexNAc"
+            },
+            {
+              "ion": "B-NeuAc"
+            },
+            {
+              "ion": "B-NeuAc-H2O"
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;Fuc1]"
+            },
+            {
+              "ion": "Y0"
+            },
+            {
+              "ion": "Y[Hex3;HexNAc1;NeuAc2]"
+            },
+            {
+              "ion": "Z0"
+            },
+            {
+              "ion": "Z[Hex3;HexNAc1;NeuAc2]"
+            }
+          ]
+        }
+      },
+      "Gal-Fuc-GM1": {
+        "anchor_scan_adducts": 0,
+        "channels_by_precursor_charge": {
+          "1": [
+            {
+              "ion": "B-HexHexNAc"
+            },
+            {
+              "ion": "B-NeuAc"
+            },
+            {
+              "ion": "B-NeuAc-H2O"
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;Fuc1]"
+            },
+            {
+              "ion": "Y0"
+            },
+            {
+              "ion": "Y[Hex3;HexNAc1;NeuAc1]"
+            },
+            {
+              "ion": "Z0"
+            },
+            {
+              "ion": "Z[Hex3;HexNAc1;NeuAc1]"
+            }
+          ],
+          "2": [
+            {
+              "ion": "B-HexHexNAc"
+            },
+            {
+              "ion": "B-NeuAc"
+            },
+            {
+              "ion": "B-NeuAc-H2O"
+            },
+            {
+              "ion": "B[Hex1;HexNAc1;Fuc1]"
+            },
+            {
+              "ion": "Y0"
+            },
+            {
+              "ion": "Y[Hex3;HexNAc1;NeuAc1]"
+            },
+            {
+              "ion": "Z0"
+            },
+            {
+              "ion": "Z[Hex3;HexNAc1;NeuAc1]"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "single_scan_tolerance_checks": [
+    {
+      "dataset": "GPST000446",
+      "purpose": "HG evidence review",
+      "precursor_da": 0.01,
+      "fragment_da": 0.04
+    },
+    {
+      "dataset": "GPST000446",
+      "purpose": "absolute-window replay",
+      "precursor_da": 0.01,
+      "fragment_da": 0.3
+    },
+    {
+      "dataset": "GPST000446",
+      "purpose": "cited PCDL settings",
+      "precursor_ppm": 25,
+      "fragment_ppm": 50,
+      "source": "https://doi.org/10.1021/acs.analchem.4c00077"
+    },
+    {
+      "dataset": "MTBLS10400",
+      "purpose": "porcine control",
+      "precursor_da": 0.01,
+      "fragment_da": 0.025
+    }
+  ]
+}

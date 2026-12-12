@@ -1,0 +1,679 @@
+{
+  "revision": "sphingolipid-cer-acidic-evidence-20261209-r6",
+  "precursor_tolerance_da": 0.01,
+  "fragment_tolerance_da": 0.3,
+  "references": {
+    "Cer standards": "https://doi.org/10.1021/acs.analchem.0c03016",
+    "GPST000446": "https://doi.org/10.1093/glycob/cwaf022",
+    "O-acetylated glycosphingolipids": "https://doi.org/10.1038/s41467-025-59755-6"
+  },
+  "curation": "Authentic Cer standards have aligned protonated, dehydrated and sodium EIC apices. GPST000446 additions use independent measured backbone and glycan products within 20 ppm. The records report total compositions.",
+  "entries": [
+    {
+      "class": "Cer",
+      "name": "Cer(t30:0)",
+      "formula": "C30H61NO4",
+      "adduct": "[M+H-H2O]+",
+      "dataset": "Hartler et al. 2020 authentic standard mixtures",
+      "author_name": "d18:0/h12:0",
+      "source_lcb": {
+        "series": "d",
+        "carbon": 18,
+        "double_bonds": 0
+      },
+      "supporting_spectra": [
+        {
+          "scan": "Mix2_1:4036",
+          "precursor_mz": 482.4571533203125,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.25189208984375,
+              "relative_intensity": 0.980846
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2271423339844,
+              "relative_intensity": 0.594885
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.43017578125,
+              "relative_intensity": 0.026567
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.138766666666665,
+            "[M+H]+": 16.138766666666665,
+            "[M+Na]+": 16.138766666666665
+          }
+        },
+        {
+          "scan": "Mix2_2:4000",
+          "precursor_mz": 482.4576416015625,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.2458801269531,
+              "relative_intensity": 0.969783
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.244384765625,
+              "relative_intensity": 0.5772
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.38531494140625,
+              "relative_intensity": 0.025702
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.201103333333332,
+            "[M+H]+": 16.201103333333332,
+            "[M+Na]+": 16.201103333333332
+          }
+        },
+        {
+          "scan": "Mix2_3:4044",
+          "precursor_mz": 482.4571838378906,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.2558898925781,
+              "relative_intensity": 0.960253
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.22857666015625,
+              "relative_intensity": 0.567373
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.50787353515625,
+              "relative_intensity": 0.023414
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.174758333333333,
+            "[M+H]+": 16.174758333333333,
+            "[M+Na]+": 16.174758333333333
+          }
+        },
+        {
+          "scan": "Mix2_4:4035",
+          "precursor_mz": 482.4575500488281,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.25225830078125,
+              "relative_intensity": 0.945091
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2523193359375,
+              "relative_intensity": 0.568044
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.4129333496094,
+              "relative_intensity": 0.026184
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.181355,
+            "[M+H]+": 16.181355,
+            "[M+Na]+": 16.181355
+          }
+        },
+        {
+          "scan": "Mix2_5:3999",
+          "precursor_mz": 482.45709228515625,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.2863464355469,
+              "relative_intensity": 0.893319
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2685852050781,
+              "relative_intensity": 0.572956
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.4429626464844,
+              "relative_intensity": 0.021619
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.231871666666667,
+            "[M+H]+": 16.231871666666667,
+            "[M+Na]+": 16.231871666666667
+          }
+        },
+        {
+          "scan": "Mix2_5:4057",
+          "precursor_mz": 482.456787109375,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.2797546386719,
+              "relative_intensity": 0.938063
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.275146484375,
+              "relative_intensity": 0.60758
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 446.46240234375,
+              "relative_intensity": 0.023618
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 16.231871666666667,
+            "[M+H]+": 16.231871666666667,
+            "[M+Na]+": 16.231871666666667
+          }
+        }
+      ]
+    },
+    {
+      "class": "Cer",
+      "name": "Cer(t36:0)",
+      "formula": "C36H73NO4",
+      "adduct": "[M+H-H2O]+",
+      "dataset": "Hartler et al. 2020 authentic standard mixtures",
+      "author_name": "d18:0/h18:0",
+      "source_lcb": {
+        "series": "d",
+        "carbon": 18,
+        "double_bonds": 0
+      },
+      "supporting_spectra": [
+        {
+          "scan": "Mix1_1:5751",
+          "precursor_mz": 566.5504150390625,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.29559326171875,
+              "relative_intensity": 0.296203
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.3001708984375,
+              "relative_intensity": 0.198921
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 530.5855712890625,
+              "relative_intensity": 0.025473
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 23.14168666666667,
+            "[M+H]+": 23.1699,
+            "[M+Na]+": 23.1699
+          }
+        },
+        {
+          "scan": "Mix1_2:5759",
+          "precursor_mz": 566.5501708984375,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.24658203125,
+              "relative_intensity": 0.277963
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2336120605469,
+              "relative_intensity": 0.177465
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 530.5037231445312,
+              "relative_intensity": 0.021793
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 23.171548333333334,
+            "[M+H]+": 23.196785000000002,
+            "[M+Na]+": 23.226243333333333
+          }
+        },
+        {
+          "scan": "Mix1_3:5765",
+          "precursor_mz": 566.5502319335938,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.29705810546875,
+              "relative_intensity": 0.294044
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2793884277344,
+              "relative_intensity": 0.191317
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 530.5899658203125,
+              "relative_intensity": 0.027519
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 23.199381666666667,
+            "[M+H]+": 23.22906,
+            "[M+Na]+": 23.254975
+          }
+        },
+        {
+          "scan": "Mix1_4:5777",
+          "precursor_mz": 566.5504150390625,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.26495361328125,
+              "relative_intensity": 0.301303
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.224365234375,
+              "relative_intensity": 0.19291
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 530.5300903320312,
+              "relative_intensity": 0.025548
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 23.23842,
+            "[M+H]+": 23.23842,
+            "[M+Na]+": 23.23842
+          }
+        },
+        {
+          "scan": "Mix1_5:5779",
+          "precursor_mz": 566.5504760742188,
+          "charge": 1,
+          "products": [
+            {
+              "name": "LCB-H2O",
+              "mz": 284.2480163574219,
+              "relative_intensity": 0.307041
+            },
+            {
+              "name": "LCB-2H2O",
+              "mz": 266.2438049316406,
+              "relative_intensity": 0.191738
+            },
+            {
+              "name": "M+H-3H2O",
+              "mz": 530.5424194335938,
+              "relative_intensity": 0.026492
+            }
+          ],
+          "chromatographic_apices_min": {
+            "[M+H-H2O]+": 23.240503333333333,
+            "[M+H]+": 23.266728333333333,
+            "[M+Na]+": 23.240503333333333
+          }
+        }
+      ]
+    },
+    {
+      "class": "GD2",
+      "name": "GD2(d38:1)",
+      "formula": "C80H142N4O34",
+      "adduct": "[M+2H]2+",
+      "dataset": "GPST000446",
+      "author_name": "GD2 - d18:1 / C20",
+      "author_id": "GPST000446:author_row:82",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Frontal_1uL:2463421",
+          "precursor_mz": 852.4867560775915,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.5702668,
+              "relative_intensity": 0.834577
+            },
+            {
+              "name": "Z1",
+              "mz": 738.6242131,
+              "relative_intensity": 0.284961
+            },
+            {
+              "name": "B1alpha",
+              "mz": 292.1036599,
+              "relative_intensity": 0.2455
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Temporal_1uL:2461345",
+          "precursor_mz": 852.4830721111151,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.5744455,
+              "relative_intensity": 0.192416
+            },
+            {
+              "name": "Z1",
+              "mz": 738.6118562,
+              "relative_intensity": 0.102137
+            },
+            {
+              "name": "B1alpha",
+              "mz": 292.1040548,
+              "relative_intensity": 0.171842
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "GD1-OAc",
+      "name": "GD1-OAc(d38:1)",
+      "formula": "C88H154N4O40",
+      "adduct": "[M+2H]2+",
+      "dataset": "GPST000446",
+      "author_name": "GD1b-OAc - d18:1 / C20",
+      "author_id": "GPST000446:author_row:65",
+      "supporting_spectra": [
+        {
+          "scan": "AD93_Temporal_1uL:2425677",
+          "precursor_mz": 954.5181047455046,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.5778111,
+              "relative_intensity": 0.307231
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.1002505,
+              "relative_intensity": 0.350537
+            },
+            {
+              "name": "B-HexHexNAc",
+              "mz": 366.1345591,
+              "relative_intensity": 0.700146
+            },
+            {
+              "name": "B-NeuAcOAc-H2O",
+              "mz": 316.1006919,
+              "relative_intensity": 0.30971
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Frontal_1uL:2479213",
+          "precursor_mz": 954.5195698515765,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.5798901,
+              "relative_intensity": 0.320728
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.1035289,
+              "relative_intensity": 0.487768
+            },
+            {
+              "name": "B-HexHexNAc",
+              "mz": 366.1387622,
+              "relative_intensity": 0.37464
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.2290403,
+              "relative_intensity": 0.074326
+            },
+            {
+              "name": "B-NeuAcOAc-H2O",
+              "mz": 316.1039446,
+              "relative_intensity": 0.074672
+            },
+            {
+              "name": "B-NeuAc2OAc-H2O",
+              "mz": 607.1940641,
+              "relative_intensity": 0.060697
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "GD1-OAc",
+      "name": "GD1-OAc(d38:1)",
+      "formula": "C88H154N4O40",
+      "adduct": "[M+H+NH4]2+",
+      "dataset": "GPST000446",
+      "author_name": "GD1b-OAc - d18:1 / C20",
+      "author_id": "GPST000446:author_row:65",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Frontal_1uL:2437174",
+          "precursor_mz": 963.025096004901,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Y0",
+              "mz": 594.5757671,
+              "relative_intensity": 0.086563
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.1054371,
+              "relative_intensity": 0.386106
+            },
+            {
+              "name": "B-HexHexNAc",
+              "mz": 366.1389406,
+              "relative_intensity": 0.735548
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.222744,
+              "relative_intensity": 0.069827
+            },
+            {
+              "name": "B-NeuAcOAc",
+              "mz": 334.1113008,
+              "relative_intensity": 0.438161
+            },
+            {
+              "name": "B-NeuAcOAc-H2O",
+              "mz": 316.102514,
+              "relative_intensity": 0.924677
+            },
+            {
+              "name": "B-NeuAc2OAc-H2O",
+              "mz": 607.202088,
+              "relative_intensity": 0.099596
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "GT1-OAc",
+      "name": "GT1-OAc(d36:1)",
+      "formula": "C97H167N5O48",
+      "adduct": "[M+2H]2+",
+      "dataset": "GPST000446",
+      "author_name": "GT1b-OAc - d18:1 / C18",
+      "author_id": "GPST000446:author_row:33",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Occipital_1uL:2150052",
+          "precursor_mz": 1086.0482214084209,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Y0",
+              "mz": 566.5400347,
+              "relative_intensity": 0.138335
+            },
+            {
+              "name": "Z0",
+              "mz": 548.532566,
+              "relative_intensity": 0.2943
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.1032281,
+              "relative_intensity": 0.26775
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.2301966,
+              "relative_intensity": 0.417608
+            },
+            {
+              "name": "B-NeuAcOAc-H2O",
+              "mz": 316.1043182,
+              "relative_intensity": 0.366338
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "GT1-OAc",
+      "name": "GT1-OAc(d38:1)",
+      "formula": "C99H171N5O48",
+      "adduct": "[M+2H]2+",
+      "dataset": "GPST000446",
+      "author_name": "GT1b-OAc - d18:1 / C20",
+      "author_id": "GPST000446:author_row:25",
+      "supporting_spectra": [
+        {
+          "scan": "HS95_Temporal_1uL:2366489",
+          "precursor_mz": 1100.059683805919,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Y0",
+              "mz": 594.5743096,
+              "relative_intensity": 0.044115
+            },
+            {
+              "name": "Z0",
+              "mz": 576.5701113,
+              "relative_intensity": 0.187006
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.1036901,
+              "relative_intensity": 0.728556
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.2431699,
+              "relative_intensity": 0.417995
+            },
+            {
+              "name": "B-NeuAc2OAc-H2O",
+              "mz": 607.1904896,
+              "relative_intensity": 0.053888
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Parietal_1uL:2347447",
+          "precursor_mz": 1100.0610249442334,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.5687888,
+              "relative_intensity": 0.210607
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.0991394,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "B-HexHexNAc",
+              "mz": 366.1459867,
+              "relative_intensity": 0.166653
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.2451105,
+              "relative_intensity": 0.358868
+            },
+            {
+              "name": "B-NeuAcOAc",
+              "mz": 334.1067739,
+              "relative_intensity": 0.420083
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "class": "GQ1",
+      "name": "GQ1(d38:1)",
+      "formula": "C108H186N6O55",
+      "adduct": "[M+2H]2+",
+      "dataset": "GPST000446",
+      "author_name": "GQ1b - d18:1 / C20",
+      "author_id": "GPST000446:author_row:4",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Thalamus_1uL:2319283",
+          "precursor_mz": 1224.6022216601618,
+          "charge": 2,
+          "products": [
+            {
+              "name": "Z0",
+              "mz": 576.56178,
+              "relative_intensity": 0.391479
+            },
+            {
+              "name": "Z-Cer+Hex2",
+              "mz": 900.6862571,
+              "relative_intensity": 0.17242
+            },
+            {
+              "name": "B-NeuAc",
+              "mz": 292.0987616,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "B-HexHexNAcNeuAc",
+              "mz": 657.2386722,
+              "relative_intensity": 0.139517
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

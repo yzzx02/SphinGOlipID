@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+outputs/
+tests/output/
+/data/
+*.egg-info/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Temporary library-build spools are never source assets.
+src/sphingolipid_toolkit/data/ms2/*_stage_*/

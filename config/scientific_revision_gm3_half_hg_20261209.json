@@ -1,0 +1,147 @@
+{
+  "revision": "sphingolipid-gm3-half-hg-20261209-r10",
+  "previous_application_revision": "sphingolipid-gm3-hg4-20261209-r9",
+  "parent_checkpoint": {
+    "path": "config/scientific_revision_gm3_hg4_20261209.json",
+    "sha256": "0c23e7bce4c0d803811a47eda2618f7c645f553f229e44f469e3330edeac6299"
+  },
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "8b5ef5f055f831ba584356fae26ac636d333b1366d88a95162dac36a0f78fc7b"
+  },
+  "rules_sha256": "76dcbd4c3a99fc72e222099c1e1978915b6f6e5ba8c9d8a5138ed4d5eb20c1d2",
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/engine.py": "3f1435a15ac50667588ac35a3f8e6986f4f2d0c8b1e21ad02a9a0454b484f71a",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "3579ea96b58759e80abf8c226a9d351dfc3ac8d9cda3891dd92148027ed0c495",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "bf007bb7028069d5a546e9da736b6e46b65b03465c44ddf73c042358a58057ab"
+  },
+  "normalization": {
+    "builder": "scripts/extend_verified_modified_sphingoid_library.py rebuild",
+    "counts": {
+      "positive": 753576,
+      "negative": 348895
+    },
+    "raw_msp_changes": 0
+  },
+  "gm3_protonated": {
+    "minimum_distinct_hg_fraction": 0.5,
+    "headgroup_products": [
+      "M+H-C11H17NO8-1Hex-H2O",
+      "M+H-C11H17NO8-2Hex-H2O",
+      "[Neu5Ac+H-2H2O]+",
+      "[Neu5Ac+H-H2O]+"
+    ],
+    "other_library_products": [
+      "Aux M+H-C11H17NO8",
+      "Aux M+H-C11H17NO8-1Hex",
+      "Aux M+H-C11H17NO8-2Hex",
+      "Aux M+H-C11H17NO8-H2O",
+      "Aux [Neu5Ac+2Hex+H-H2O]+",
+      "Aux [Neu5Ac+Hex+H-H2O]+",
+      "M+H-H2O",
+      "[M+H]+"
+    ],
+    "other_exclusive_raw_base_peak_fraction": 0.005,
+    "scoring_weights_percent": {
+      "hg": 60,
+      "lcb": 20,
+      "other": 20
+    },
+    "protonated_library_records_audited": 1320
+  },
+  "human_validation": {
+    "dataset": "https://glycopost.glycosmos.org/entry/GPST000446",
+    "source_files": 13,
+    "native_ms2_scans": 13988,
+    "precursor_ppm": 25,
+    "fragment_ppm": 50,
+    "native_centroid_comparable": {
+      "all": {
+        "references": 130,
+        "recalled": 74,
+        "stages": {
+          "2": 19,
+          "3": 37,
+          "6": 74
+        }
+      },
+      "acidic": {
+        "references": 110,
+        "recalled": 61,
+        "stages": {
+          "2": 13,
+          "3": 36,
+          "6": 61
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 87,
+        "recalled": 40,
+        "stages": {
+          "2": 11,
+          "3": 36,
+          "6": 40
+        }
+      }
+    },
+    "native_top1_scan_change_count": 0,
+    "native_rule_control_sha256": "b710bc0b396ad8fc5c9fc9635d8709d4e334345475c77fbd3e7040fd260cd399",
+    "native_full_replay_sha256": "7ebf44b2d5cabde1c5575f5fcc33084d1e7c16e5afc5e8aa2c0a7913a8f1d456",
+    "native_additional_extraction_hypotheses": {
+      "higher_isotope": 76,
+      "coisolated_m0": 9
+    },
+    "profile_reextraction": {
+      "preprocessing": "MSConvert peakPicking cwt msLevel=2 (defaults)",
+      "scope": "sensitivity analysis with the original candidate precursors and all eligible human queries",
+      "sample_count": 13,
+      "queries": 2654,
+      "human_comparable": {
+        "all": {
+          "references": 130,
+          "recalled": 88
+        },
+        "acidic": {
+          "references": 110,
+          "recalled": 75
+        },
+        "SHexCer": {
+          "references": 23,
+          "recalled": 20
+        },
+        "gangliosides": {
+          "references": 87,
+          "recalled": 55
+        }
+      },
+      "replay_sha256": "5486619a85bc8ff14964627b6adebe40a7e15ce8f2b0ac1bc2a34a7a70d19ed0",
+      "identical_ordered_candidates_verified_sha256": "7cdbb4fe3db3b50e35451ffe28f07031b700ef53b98b7f2db6d87cccbd33d1b0",
+      "openms_followup_scans": 27,
+      "top1_under_both_pickers_in_an_author_peak": 6,
+      "openms_followup_sha256": "e20b8357b1a504da9b9ca996f11b1f93ad6afcdc108e81b45c9fac7d8d150cdd",
+      "gm3_reference": [
+        "GM3",
+        42,
+        2,
+        2
+      ],
+      "gm3_original_scan": "NCI72_Cingulate_1uL:2786113",
+      "gm3_scores": {
+        "cwt": 96.391,
+        "openms": 96.4521
+      }
+    }
+  }
+}

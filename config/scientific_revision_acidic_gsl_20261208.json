@@ -1,0 +1,154 @@
+{
+  "revision": "sphingolipid-acidic-gsl-20261208-r5",
+  "previous_application_revision": "sphingolipid-positive-structural-pools-20261125-r4",
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "validation_parent": {
+    "path": "config/scientific_revision_positive_structural_pools_20261126.json",
+    "sha256": "856f519125885315a912edb75ee2333c593093ed944506b49445935d65feb5c7"
+  },
+  "evidence_manifest": {
+    "path": "config/positive_acidic_gsl_evidence_20261208.json",
+    "sha256": "b03bd3de7abe9790f843f2001cf048fc2bd5e4fe724e83c82571b3d869b36d46"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "244d71f32e939c10dda34b00057bca93a9a0ac8b723e8bd5567834a0a3c8ca82"
+  },
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/acidic_scoring.py": "9345e1f1bba3b984c3e9fe8d33923edc92b8928957567dc1eb650de8e45cabcd",
+    "src/sphingolipid_toolkit/engine.py": "0f6d0cb24bb7dbfe066ba3df1a593b04836c7f0b0b3ab82b79def18ab262b5cc",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/gate_policy.py": "463af5c3d75a2b9568c4a8c769d354706657b95b7a4bcfdaa1126c46c758e04b",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "86f9f10eaae862d35f935a49b2b8547a1849b1cff1ebe313fee518c1ba3a0131",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/positive_hexosylceramide.py": "4dfc7b447870e4d3c99c7c9c1b35c330ee6d7e95ac0ac6da5676848e4e0ca25d",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "bcf001c2e0b81dd3ef4c6b9e89c6c61e51aa169abbc7a15c147afd7657101987",
+    "scripts/build_acidic_gsl_library.py": "ae8a98f020540fc6a5441633b4bd53b51da2911c8756fa1d6117ed8430da9069"
+  },
+  "library_rules_sha256": "6c65d9680de1cdf15dcc903d5395f6a848c9182d36202417cb4c20d49258dbc5",
+  "libraries": {
+    "positive": {
+      "index_sha256": "29b33f02e732d23174671f42c4c46f3e6513464c32969fca7e48dc58b1e0779b",
+      "index_bytes": 46759936,
+      "raw_records_freshly_normalized": 745832,
+      "derived_records_freshly_generated": 7735,
+      "preserved_original_records": 753564,
+      "preserved_ids_order_and_all_scientific_fields": false,
+      "matched_expected_scientific_fields": true,
+      "rebuilt_search_plans": true,
+      "blockwise_roundtrip_verified": true,
+      "new_record_ids": [
+        1816782,
+        1816783,
+        1816784
+      ],
+      "evidence_sha256": "b03bd3de7abe9790f843f2001cf048fc2bd5e4fe724e83c82571b3d869b36d46",
+      "added_total_compositions": [
+        [
+          "GD2(d36:0)",
+          "[M+2H]2+"
+        ],
+        [
+          "GD2(d36:1)",
+          "[M+2H]2+"
+        ],
+        [
+          "SHexCer(t43:0)",
+          "[M+H-H2O]+"
+        ]
+      ],
+      "raw_content_sha256": "8f2c0c989676615f015aa2dde3cc597edebed0e849763da1a97f3d591aa2c1a6",
+      "source_sha256": "07783cc2c8d9b66b2db039cfd671736d9154b49056d5be99a3b6beb9317af1ef",
+      "previous_index_sha256": "75c21b4dde2ba7dc2c30655fa0384a2dded22612206ed6e87f6ee79bd38d1b44",
+      "normalized_records": 753567
+    },
+    "negative": {
+      "index_sha256": "7298a92c5b388a024b8cfa40291b41ea660c82ccab8b9566eacd28d3a2b791d4",
+      "index_bytes": 23515136,
+      "raw_records_freshly_normalized": 348895,
+      "derived_records_freshly_generated": 0,
+      "preserved_original_records": 348895,
+      "preserved_ids_order_and_all_scientific_fields": true,
+      "matched_expected_scientific_fields": true,
+      "rebuilt_search_plans": true,
+      "blockwise_roundtrip_verified": true,
+      "new_record_ids": [],
+      "raw_content_sha256": "ecc61dd2650b4df77de1a0cdc92186ad734c13167c19f8da94141db074c9d77c",
+      "source_sha256": "c05a165449ff9be6b5fc93a05ee619b2c141edde3256181bf5a84c5e58a4d4f9",
+      "previous_index_sha256": "f0bb3205cf9834523a9e936866dad7f66b27058cd46b2c0be7a5244fce35bb3e",
+      "normalized_records": 348895
+    }
+  },
+  "gates": {
+    "protonated_GM2": "3 of 6 distinct HG channels, including Y0/Z0, B1alpha and B2/B3",
+    "protonated_GD2": "4 of 8 distinct HG channels, with Cer-containing Y/Z, extended glycan and NeuAc evidence",
+    "doubly_protonated_GD2": "3 of 6 distinct HG channels, with Cer-containing Y/Z, extended glycan and NeuAc evidence",
+    "dehydrated_protonated_SHexCer": "two distinct sulfate-related HG products",
+    "LCB": "Remaining acidic ganglioside centroids closer to a modeled glycan ion are excluded from chain evidence."
+  },
+  "benchmark": {
+    "query_count": 4556,
+    "reference_count": 440,
+    "input_sha256": "83b2adf34e06ba640c15bed02586657de65cb45ad56ca137e2d0fe3ed168a0b4",
+    "reference_sha256": "edd4ca448e9e126f9b3850b74e33d0b3ddfb95d1500168ebf9baed0128fe4fc8",
+    "precursor_da": 0.01,
+    "ms2_da": 0.3,
+    "minimum_score": 50,
+    "recall_rule": "a qualifying Top-1 total composition and corresponding adduct in any linked spectrum",
+    "counts": {
+      "Standards": {
+        "n": 62,
+        "top1": 60,
+        "top3": 60,
+        "all_top1_identities": 82
+      },
+      "Mouse brain": {
+        "n": 80,
+        "top1": 67,
+        "top3": 67,
+        "all_top1_identities": 70
+      },
+      "Plasma": {
+        "n": 64,
+        "top1": 51,
+        "top3": 51,
+        "all_top1_identities": 55
+      },
+      "GPST000446 human brain": {
+        "n": 130,
+        "top1": 73,
+        "top3": 73,
+        "all_top1_identities": 93
+      },
+      "Porcine GSL (NC 2024)": {
+        "n": 104,
+        "top1": 86,
+        "top3": 86,
+        "all_top1_identities": 90
+      },
+      "Pooled": {
+        "n": 440,
+        "top1": 337,
+        "top3": 337,
+        "all_top1_identities": 390
+      }
+    },
+    "acidic_panel": {
+      "top1": 70,
+      "reference_totals": 131
+    },
+    "false_negative_stages": {
+      "0": 19,
+      "1": 42,
+      "4": 70
+    },
+    "newly_recalled_reference_totals": [
+      "GD2 36:0;O2",
+      "GD2 36:1;O2",
+      "SHexCer 43:0;O3"
+    ],
+    "evidence_and_replay_share_dataset": "GPST000446",
+    "tests_passed": 1179
+  }
+}

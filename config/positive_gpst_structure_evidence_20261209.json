@@ -1,0 +1,29 @@
+{
+  "dataset": "GlycoPOST GPST000446",
+  "source_publication": "https://doi.org/10.1093/glycob/cwaf022",
+  "source_structure_and_products": "https://doi.org/10.1021/acs.analchem.4c00077",
+  "linkage_product_reference": "https://doi.org/10.1038/s41467-024-53032-8",
+  "precursor_tolerance_ppm": 25,
+  "product_tolerance_ppm": 50,
+  "entries": [
+    {
+      "class": "GM3",
+      "name": "GM3(d18:1/16:0)",
+      "formula": "C57H104N2O21",
+      "adduct": "[M+2H]2+",
+      "chain": [18, 1, 16, 0],
+      "evidence": {
+        "file": "NCI72_Pons_1uL",
+        "ms1_scan": 2180501,
+        "ms2_scan": 2182996,
+        "charge": 2,
+        "measured_precursor_mz": 577.3666688833125,
+        "products": {
+          "[Neu5Ac+H-2H2O]+": {"mz": 274.0942508798067, "relative_intensity": 1.0},
+          "M+H-C11H17NO8-2Hex-H2O": {"mz": 520.5269226076094, "relative_intensity": 0.31745266511404646},
+          "LCB-2H2O": {"mz": 264.27804907237476, "relative_intensity": 0.3520062578890291}
+        }
+      }
+    }
+  ]
+}

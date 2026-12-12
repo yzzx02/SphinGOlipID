@@ -1,0 +1,244 @@
+{
+  "revision": "sphingolipid-gpst-structural-20261209-r8",
+  "previous_application_revision": "sphingolipid-acidic-hg8-20261209-r7",
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "parent_checkpoint": {
+    "path": "config/scientific_revision_acidic_hg8_20261209.json",
+    "sha256": "e2c83330b18c0aabb7b6a6a65f710e1b15460c7f7566952755795f561a207213"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "b6b6709ef7375d93f58439652ca8f9ef0d128dcad124fbb2aea8e8f95d32d167"
+  },
+  "rules_sha256": "4dedbb4131f8d7a2606199121a2bf1ab7adc58e82aa227d75f66ceff581beebe",
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/engine.py": "847e428b3fa26f7e3e44d23f9b04667acf9116daa01b8f6c625cb56949eafdfc",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "5df4056417a4b710637d1ce83d08b7fc34c4f7d357874b577e1972d6a696140c",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "4436da471ceacf28ae52428698b4119f648eee6e7a6e3e5c444f543191afe20b",
+    "scripts/build_gpst_structural_library.py": "cd2e438ed230d0f19ebcd29063e8be0a70552b17caaa71c627dc27446e31b2a4"
+  },
+  "curated_library_evidence": {
+    "path": "config/positive_gpst_structure_evidence_20261209.json",
+    "sha256": "833b6d6f574539d1653a0bf4b3b9db569fceeab770be5b74520733902cb3f821"
+  },
+  "human_dataset": {
+    "repository": "https://glycopost.glycosmos.org/entry/GPST000446",
+    "source_file_manifest_sha256": "da14cf5638a88183a6d200bd6de587ebafd202d3c4c1bb03c256f132fd50f426",
+    "native_centroid_jsonl_sha256": {
+      "AD74_Temporal_1uL": "1d6fabe136ae64257ccc790e5854e339dafed45e08baeead6eb4b9ae53d41fd0",
+      "AD93_Temporal_1uL": "c24d893aa16055ca09f2f2d162b392f2850036b20b9c473defbc7c54e6d6c3e7",
+      "HS95_Temporal_1uL": "fd3a33b8edf4c301004b5a776944691eb016264976082294043334a009a38d46",
+      "NCI72_Cerebellum_1uL": "d3090c3d3a91e65d412aa60573aba25c701afac8a6b37e1b6ad7b627b17c94d7",
+      "NCI72_Cingulate_1uL": "5c1b6175e7e4d22251967c62eff71098b53cae704b4d9bd6d198eee8b513a67d",
+      "NCI72_CuadateNucleus_1uL": "1cbedb87ba826a61e8aeb5d9328f5f129a94c03c7cddb5abc4aad7ab10720c13",
+      "NCI72_Frontal_1uL": "5af1c2b6ffd7bf573b08b0d655cbade6f549208326f63994acf370d37b85aaff",
+      "NCI72_Hippocampus_2uL": "91718db1b0703d707877044e77ecdeb5a1a0f349b6e600c36e380a94d5056175",
+      "NCI72_Occipital_1uL": "da6c3ba81f80826ca874b920b0c52ae4a43a5a625219c9c947ee6368873783bc",
+      "NCI72_Parietal_1uL": "abcd04eb1cc0c4fde87383ec76a4c65c35b2280a5d55537bcc59fa24e1f5e8fd",
+      "NCI72_Pons_1uL": "b4a286e39a20541a5303a24844069b3349d27917b5cd533ed45e97f716d2710a",
+      "NCI72_Temporal_1uL": "3b77fa4c3a21869366d42e8ab677191b4348410ba3f62b9d3696bab42ff0427a",
+      "NCI72_Thalamus_1uL": "75ad7a9fa51cbb5ee2f973802c276ffd0cf48eba2157006773a82d612f855fb1"
+    },
+    "native_ms1_scans": 49273,
+    "native_ms2_scans": 13988,
+    "source_structure_rows_recalculated": 231,
+    "checked_r7_precursors": 225222,
+    "maximum_r7_precursor_formula_deviation_ppm": 0.08348716473705053,
+    "precursor_ppm": 25,
+    "fragment_ppm": 50,
+    "literature_rt_filter": false,
+    "normalization": "Top-1 or tied Top-1 in any qualifying spectrum at sum composition level",
+    "source_total_compositions": 222,
+    "ms1_and_m0_linked_compositions": 144
+  },
+  "gd1_diammonium": {
+    "headgroup_alternatives": {
+      "GD1a": [
+        {
+          "ion": "B-HexHexNAcNeuAc",
+          "exact_mz": 657.234888924681,
+          "supporting_precursor_linked_scans": 57,
+          "supporting_files": 13
+        },
+        {
+          "ion": "B-HexHexNAcNeuAc-H2O",
+          "exact_mz": 639.2243242446809,
+          "supporting_precursor_linked_scans": 1,
+          "supporting_files": 1
+        }
+      ],
+      "GD1b": [
+        {
+          "ion": "B-NeuAc2",
+          "exact_mz": 583.1981094913009,
+          "supporting_precursor_linked_scans": 45,
+          "supporting_files": 12
+        },
+        {
+          "ion": "B-NeuAc2-H2O",
+          "exact_mz": 565.1875448113009,
+          "supporting_precursor_linked_scans": 33,
+          "supporting_files": 12
+        }
+      ]
+    },
+    "policy": "Count one linkage-supporting HG ion and require composition-specific chain evidence. Both LCB-H2O and LCB-2H2O are eligible LCB fragments. The shared HexHexNAc ion at 366.1400 supplies optional support only.",
+    "interpretation": "Positive glycan products can be shared across linkage isomers. This validation assesses sum composition, without assigning linkage truth from precursor mass."
+  },
+  "validation": {
+    "r7_comparable": {
+      "all": {
+        "references": 130,
+        "recalled": 71,
+        "stages": {
+          "2": 20,
+          "3": 39,
+          "6": 71
+        }
+      },
+      "acidic": {
+        "references": 110,
+        "recalled": 58,
+        "stages": {
+          "2": 14,
+          "3": 38,
+          "6": 58
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 87,
+        "recalled": 37,
+        "stages": {
+          "2": 12,
+          "3": 38,
+          "6": 37
+        }
+      }
+    },
+    "r8_comparable": {
+      "all": {
+        "references": 130,
+        "recalled": 73,
+        "stages": {
+          "2": 19,
+          "3": 38,
+          "6": 73
+        }
+      },
+      "acidic": {
+        "references": 110,
+        "recalled": 60,
+        "stages": {
+          "2": 13,
+          "3": 37,
+          "6": 60
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 87,
+        "recalled": 39,
+        "stages": {
+          "2": 11,
+          "3": 37,
+          "6": 39
+        }
+      }
+    },
+    "r7_all_linked": {
+      "all": {
+        "references": 144,
+        "recalled": 72,
+        "stages": {
+          "2": 27,
+          "3": 45,
+          "6": 72
+        }
+      },
+      "acidic": {
+        "references": 122,
+        "recalled": 58,
+        "stages": {
+          "2": 20,
+          "3": 44,
+          "6": 58
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 99,
+        "recalled": 37,
+        "stages": {
+          "2": 18,
+          "3": 44,
+          "6": 37
+        }
+      }
+    },
+    "r8_all_linked": {
+      "all": {
+        "references": 144,
+        "recalled": 74,
+        "stages": {
+          "2": 26,
+          "3": 44,
+          "6": 74
+        }
+      },
+      "acidic": {
+        "references": 122,
+        "recalled": 60,
+        "stages": {
+          "2": 19,
+          "3": 43,
+          "6": 60
+        }
+      },
+      "SHexCer": {
+        "references": 23,
+        "recalled": 21,
+        "stages": {
+          "2": 2,
+          "6": 21
+        }
+      },
+      "gangliosides": {
+        "references": 99,
+        "recalled": 39,
+        "stages": {
+          "2": 17,
+          "3": 43,
+          "6": 39
+        }
+      }
+    },
+    "curation_and_replay_share_dataset": true,
+    "raw_combined_adduct_review_sha256": "b4783a0711b11716b4251b097f0a9c35f399f01bd50caf97e67ca862f2360819",
+    "current_human_replay_sha256": "96e6e551c304eff70f9f2aa24a8db732dbf073a6caeb3027d78c9a27f398799c"
+  }
+}

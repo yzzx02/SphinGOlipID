@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sphingolipid-toolkit"
+version = "1.0.0"
+description = "SphinGOlipID sphingolipid identification with fragment-pool evidence gates"
+readme = "README.md"
+license-files = ["licenses/LipidGate-MIT.txt"]
+requires-python = ">=3.10"
+dependencies = [
+    "pymzml>=2.5",
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "openpyxl>=3.1",
+    "xlsxwriter>=3.0",
+    "scikit-learn>=1.2",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pyteomics[xml]>=4.6,<5",
+]
+
+[project.scripts]
+sphingolipid-ms2 = "sphingolipid_toolkit.cli:main"
+sphingolipid-identify = "sphingolipid_toolkit.identify_cli:main"
+sphingolipid-targeted = "sphingolipid_toolkit.targeted_list:main"
+sphingolipid-targeted-mzml = "sphingolipid_toolkit.targeted_mzml_pipeline:main"
+sphingolipid-gui = "sphingolipid_toolkit.gui:main"
+sphingolipid-untargeted = "sphingolipid_toolkit.untargeted_cli:main"
+
+[project.urls]
+Repository = "https://github.com/yzzx02/SphinGOlipID"
+Issues = "https://github.com/yzzx02/SphinGOlipID/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sphingolipid_toolkit = ["gui_assets/*.png", "r/*.R", "data/*.json", "data/*.csv.gz", "data/ms2/*.sqlite", "data/ms2/*.msp.gz"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

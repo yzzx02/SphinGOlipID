@@ -1,0 +1,226 @@
+{
+  "revision": "sphingolipid-cer-acidic-evidence-20261209-r6",
+  "previous_application_revision": "sphingolipid-acidic-gsl-20261208-r5",
+  "imported_snapshot": {
+    "path": "config/engine_revision.json",
+    "sha256": "6046bd7a4bbbd1debd86b8bf059a3931aaccbf74f17a38278be75713b528ae8e"
+  },
+  "parent_checkpoint": {
+    "path": "config/scientific_revision_acidic_gsl_20261208.json",
+    "sha256": "6dc4fb0f800cbec9a0f98d39420959030d0d5b75d8fdffdd306c3518f5f604be"
+  },
+  "evidence_manifest": {
+    "path": "config/positive_cer_acidic_evidence_20261209.json",
+    "sha256": "3f6034c5a7acccc5732ada04ce37d78e8e4e8423e00e58e3c9009e7c8f059a85"
+  },
+  "library_manifest": {
+    "path": "src/sphingolipid_toolkit/data/library_revision.json",
+    "sha256": "c2f13fac00bab5d08388d0798c1a74cc42dd8b52a0dd7da93d551eb9973abc30"
+  },
+  "scientific_code_sha256": {
+    "src/sphingolipid_toolkit/engine.py": "49c142b8c372c9d8a13135ed23040f78ba62e77f652f6d769c39c6a0a1289d45",
+    "src/sphingolipid_toolkit/acidic_scoring.py": "eeecc9ff470efe42d2763f334bd6b83be97e2fd80ae6653312a5f8d6f89c7512",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/positive_dehydrated_ceramide.py": "3365f7540f1beec1aa0996b46a7003b8458180cd37eb6e877567c48b63d183c4",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/headgroup_core.py": "460d38301ecf5c4d8d8f5753ed3d9c9b7694f602f6fad5f4fd46a6c1efb30295",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/positive_hexosylceramide.py": "310d223895882800e2f42a4b6921a7cff4cf9ce9a8dff1c0d7bbb05bab2c048f",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_rules.py": "19ecbda1f0a4f70917f8f85d3bd0c7729d6fa23b50bb09404c69197d279e5c83",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/gate_policy.py": "1dd29da77f6a843b0ef3fad3c162e4a0e0587628d73812791dcc94cb877a9755",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/sphingolipid_scoring.py": "676a630ad821b3e55fb858230dbef53c722f152bd94db20f88f2cd0160bf233f",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/evidence_policy.py": "802d61af1fac8518d51383f299c729c899ef7e037a043c87c6b6485be9c5ab54",
+    "src/sphingolipid_toolkit/_vendor/lipidgate/ms2/scoring.py": "569e31a3289de907efd3cb7001a3269338a19643b6b27448dc7661f30cde5dc2",
+    "scripts/build_cer_acidic_evidence_library.py": "5e6a9bfe5a344d5e5a360a671b5c0cb091f9ad92a0a995df27d9fdcddc3ae5dd"
+  },
+  "vendor_rules_sha256": "115a1f4fda6fcf83363b1957af1ed906de2e8aa5d45f41b33b5697481f53f356",
+  "libraries": {
+    "positive": {
+      "source_sha256": "eae24963c56e41931539e2deb43d88851d87159970908c0b7f4f278fa43eb1a9",
+      "index_sha256": "ba4e0251351d2829c3291a7f77738b8ab14b3a4e775c8523393cf9a84ee449dd",
+      "previous_index_sha256": "29b33f02e732d23174671f42c4c46f3e6513464c32969fca7e48dc58b1e0779b",
+      "raw_records_freshly_normalized": 745840,
+      "normalized_records": 753575,
+      "preserved_original_records": 753567,
+      "new_record_ids": [
+        1816785,
+        1816786,
+        1816787,
+        1816788,
+        1816789,
+        1816790,
+        1816791,
+        1816792
+      ],
+      "matched_expected_scientific_fields": true,
+      "blockwise_roundtrip_verified": true
+    },
+    "negative": {
+      "source_sha256": "c05a165449ff9be6b5fc93a05ee619b2c141edde3256181bf5a84c5e58a4d4f9",
+      "index_sha256": "8a2ae1db870914be8c92fce4a7149a80fb6e1c8eb504b33d3bcb18eecccef0db",
+      "previous_index_sha256": "7298a92c5b388a024b8cfa40291b41ea660c82ccab8b9566eacd28d3a2b791d4",
+      "raw_records_freshly_normalized": 348895,
+      "normalized_records": 348895,
+      "preserved_original_records": 348895,
+      "new_record_ids": [],
+      "matched_expected_scientific_fields": true,
+      "blockwise_roundtrip_verified": true
+    }
+  },
+  "scientific_changes": {
+    "Cer [M+H-H2O]+": "Two distinct composition-specific LCB products, inclusive at 1% raw intensity, and the independent backbone product M+H-3H2O. Total composition report. LCB/Other 60/40, with the backbone product used only for admission.",
+    "GD2 [M+2H]2+": "Add Z1 as an alternative ceramide-retaining glycan anchor where present in the library.",
+    "GD1-OAc / GT1-OAc": "Require Cer Y0 or Z0, NeuAc, an extended HexNAc product and a distinct acetylated NeuAc product.",
+    "GQ1": "Require Y0 or Z0, independent Z-Cer+Hex2, NeuAc and Hex/HexNAc/NeuAc products. Total composition report."
+  },
+  "benchmark": {
+    "library_sha256": "ba4e0251351d2829c3291a7f77738b8ab14b3a4e775c8523393cf9a84ee449dd",
+    "input_sha256": "83b2adf34e06ba640c15bed02586657de65cb45ad56ca137e2d0fe3ed168a0b4",
+    "reference_sha256": "edd4ca448e9e126f9b3850b74e33d0b3ddfb95d1500168ebf9baed0128fe4fc8",
+    "query_count": 4556,
+    "settings": {
+      "ms2_da": 0.3,
+      "ms2_ppm": null,
+      "h_only": false,
+      "min_score": 50,
+      "non_sodium": false,
+      "no_prefilter": false,
+      "charge_overrides": null,
+      "precursor_da": 0.01,
+      "shadow_hg_cap": null,
+      "gm2_six": false
+    },
+    "reference_count": 440,
+    "recall_unit": "Dataset and reference total composition",
+    "qualifying_hit": "At least one linked qualifying Top-1 spectrum, including first-rank ties.",
+    "panels": [
+      {
+        "范围": "Standards",
+        "参考总组成数": 62,
+        "原 Top-1": 60,
+        "修复后 Top-1": 62
+      },
+      {
+        "范围": "Mouse brain",
+        "参考总组成数": 80,
+        "原 Top-1": 67,
+        "修复后 Top-1": 67
+      },
+      {
+        "范围": "Plasma",
+        "参考总组成数": 64,
+        "原 Top-1": 51,
+        "修复后 Top-1": 51
+      },
+      {
+        "范围": "GPST000446 human brain",
+        "参考总组成数": 130,
+        "原 Top-1": 73,
+        "修复后 Top-1": 77
+      },
+      {
+        "范围": "Porcine GSL (NC 2024)",
+        "参考总组成数": 104,
+        "原 Top-1": 86,
+        "修复后 Top-1": 86
+      },
+      {
+        "范围": "人脑和猪脑酸性糖鞘脂",
+        "参考总组成数": 131,
+        "原 Top-1": 70,
+        "修复后 Top-1": 74
+      },
+      {
+        "范围": "合计",
+        "参考总组成数": 440,
+        "原 Top-1": 337,
+        "修复后 Top-1": 343
+      }
+    ],
+    "standards_scan_counts": {
+      "Cer 30:0;O3": {
+        "associated_spectra": 21,
+        "qualifying_top1_spectra": 6,
+        "tied_top1_spectra": 0
+      },
+      "Cer 36:0;O3": {
+        "associated_spectra": 19,
+        "qualifying_top1_spectra": 5,
+        "tied_top1_spectra": 5
+      }
+    },
+    "acidic_stages": {
+      "0": 14,
+      "1": 42,
+      "4": 74,
+      "3": 1
+    },
+    "missing_precursor_review": {
+      "reviewed": 19,
+      "with_added_candidates": 5,
+      "recalled": 4
+    },
+    "gained": [
+      {
+        "dataset": "GPST000446 human brain",
+        "key": [
+          "GD1-OAc",
+          38,
+          1,
+          2
+        ],
+        "best_scan": "HS95_Temporal_1uL:2428157"
+      },
+      {
+        "dataset": "GPST000446 human brain",
+        "key": [
+          "GD2",
+          38,
+          1,
+          2
+        ],
+        "best_scan": "NCI72_Parietal_1uL:2462973"
+      },
+      {
+        "dataset": "GPST000446 human brain",
+        "key": [
+          "GQ1",
+          38,
+          1,
+          2
+        ],
+        "best_scan": "NCI72_Thalamus_1uL:2319283"
+      },
+      {
+        "dataset": "GPST000446 human brain",
+        "key": [
+          "GT1-OAc",
+          38,
+          1,
+          2
+        ],
+        "best_scan": "NCI72_Thalamus_1uL:2337708"
+      },
+      {
+        "dataset": "Standards",
+        "key": [
+          "Cer",
+          30,
+          0,
+          3
+        ],
+        "best_scan": "Mix2_1:4036"
+      },
+      {
+        "dataset": "Standards",
+        "key": [
+          "Cer",
+          36,
+          0,
+          3
+        ],
+        "best_scan": "Mix1_5:5779"
+      }
+    ],
+    "previous_hits_lost": 0,
+    "source_overlap": "The newly added entries were supported by spectra in the replay cohort.",
+    "tests_passed": 1187
+  }
+}

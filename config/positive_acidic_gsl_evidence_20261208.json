@@ -1,0 +1,158 @@
+{
+  "revision": "sphingolipid-acidic-gsl-20261208-r5",
+  "reference": "https://doi.org/10.1093/glycob/cwaf022",
+  "precursor_tolerance_ppm": 10,
+  "product_review_tolerance_ppm": 20,
+  "entries": [
+    {
+      "name": "GD2(d36:0)",
+      "adduct": "[M+2H]2+",
+      "formula": "C78H140N4O34",
+      "author_id": "GPST000446:author_row:85",
+      "author_name": "GD2 - d18:0 / C18",
+      "dataset": "GPST000446",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Cerebellum_1uL:2328384",
+          "precursor_mz": 839.4761046104987,
+          "charge": 2,
+          "products": [
+            {
+              "name": "B1alpha",
+              "mz": 292.10254918423135,
+              "relative_intensity": 0.487037
+            },
+            {
+              "name": "Y1",
+              "mz": 730.6121840758105,
+              "relative_intensity": 0.28471
+            },
+            {
+              "name": "Y0",
+              "mz": 568.5634948716299,
+              "relative_intensity": 0.534346
+            }
+          ]
+        }
+      ],
+      "class": "GD2"
+    },
+    {
+      "name": "GD2(d36:1)",
+      "adduct": "[M+2H]2+",
+      "formula": "C78H138N4O34",
+      "author_id": "GPST000446:author_row:84",
+      "author_name": "GD2 - d18:1 / C18",
+      "dataset": "GPST000446",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Cerebellum_1uL:2238716",
+          "precursor_mz": 838.4697293908764,
+          "charge": 2,
+          "products": [
+            {
+              "name": "B1alpha",
+              "mz": 292.09938772301876,
+              "relative_intensity": 0.639227
+            },
+            {
+              "name": "Z2beta",
+              "mz": 1454.84767763801,
+              "relative_intensity": 0.141874
+            },
+            {
+              "name": "Z0",
+              "mz": 548.5334165734421,
+              "relative_intensity": 0.475108
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Cingulate_1uL:2255756",
+          "precursor_mz": 838.4721521529789,
+          "charge": 2,
+          "products": [
+            {
+              "name": "B1alpha",
+              "mz": 292.1040892345815,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "Y2beta",
+              "mz": 1472.84147119467,
+              "relative_intensity": 0.196479
+            },
+            {
+              "name": "Y0",
+              "mz": 566.5557511484429,
+              "relative_intensity": 0.228599
+            }
+          ]
+        }
+      ],
+      "class": "GD2"
+    },
+    {
+      "name": "SHexCer(t43:0)",
+      "adduct": "[M+H-H2O]+",
+      "formula": "C49H97NO12S",
+      "author_id": "GPST000446:author_row:216",
+      "author_name": "SM4 - t18:0 / C25",
+      "dataset": "GPST000446",
+      "supporting_spectra": [
+        {
+          "scan": "NCI72_Cerebellum_1uL:3073960",
+          "precursor_mz": 906.6689012769333,
+          "charge": 1,
+          "products": [
+            {
+              "name": "M+H-H2O-H2SO4",
+              "mz": 808.7076203757847,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "M+H-H2O-H2SO4-C6H10O5",
+              "mz": 646.6425196778939,
+              "relative_intensity": 0.537444
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Frontal_1uL:3075824",
+          "precursor_mz": 906.6711695237616,
+          "charge": 1,
+          "products": [
+            {
+              "name": "M+H-H2O-H2SO4",
+              "mz": 808.7121192566431,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "M+H-H2O-H2SO4-C6H10O5",
+              "mz": 646.6493568110594,
+              "relative_intensity": 0.570773
+            }
+          ]
+        },
+        {
+          "scan": "NCI72_Occipital_1uL:3082210",
+          "precursor_mz": 906.6728669358669,
+          "charge": 1,
+          "products": [
+            {
+              "name": "M+H-H2O-H2SO4",
+              "mz": 808.6984787128627,
+              "relative_intensity": 1.0
+            },
+            {
+              "name": "M+H-H2O-H2SO4-C6H10O5",
+              "mz": 646.6520704260097,
+              "relative_intensity": 0.321952
+            }
+          ]
+        }
+      ],
+      "class": "SHexCer"
+    }
+  ]
+}
