@@ -1,0 +1,21 @@
+# Store the actual libraries in the source ZIP as well as in the wheel.
+*.msp.gz binary -filter
+*.sqlite binary -filter
+src/sphingolipid_toolkit/data/*.csv.gz binary -filter
+*.bat text eol=crlf
+*.R text eol=lf
+
+# Rule fingerprints must survive clones on Windows and Linux.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+
+# Preserve the exact attributed upstream snapshot, including trailing newlines.
+src/sphingolipid_toolkit/_vendor/** -whitespace
+examples/*.mzML binary
+examples/MassHunter_Targets.csv -text whitespace=cr-at-eol
+src/sphingolipid_toolkit/data/SphinGOlipID_MS1.csv text eol=lf

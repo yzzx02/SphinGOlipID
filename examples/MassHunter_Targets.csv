@@ -1,0 +1,3 @@
+TargetedMSMSTable,,,,,,,
+On,Prec. m/z,Z,Ret. Time (min),Delta Ret. Time (min),Iso. Width,Collision Energy,Acquisition Time (ms/spec)
+TRUE,538.5194,1,0.667,0.4,Medium (~4 m/z),40,

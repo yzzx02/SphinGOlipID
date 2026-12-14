@@ -1,0 +1,78 @@
+name: Desktop and package
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build and install the wheel
+        shell: pwsh
+        run: |
+          python -m pip install build
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m build --wheel
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $wheel = Get-Item dist/*.whl
+          python -m pip install $wheel.FullName
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m pip check
+      - name: Identify a spectrum using the installed package and bundled library
+        shell: pwsh
+        run: |
+          $fixture = Join-Path $env:GITHUB_WORKSPACE 'examples/Cer_positive.mzML'
+          Set-Location $env:RUNNER_TEMP
+          sphingolipid-identify $fixture --output identified.xlsx
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -I -c "import pandas as pd; result = pd.read_excel('identified.xlsx'); assert not result.empty"
+      - name: Verify the Agilent template and MS1 reference in the installed wheel
+        shell: pwsh
+        run: |
+          $sample = Join-Path $env:GITHUB_WORKSPACE 'examples/Cer_positive.mzML'
+          $targets = Join-Path $env:GITHUB_WORKSPACE 'examples/MassHunter_Targets.csv'
+          Set-Location $env:RUNNER_TEMP
+          sphingolipid-targeted $sample --target-list $targets --output targets.xlsx
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          @'
+          from importlib.resources import files
+          import pandas as pd
+          ref = files("sphingolipid_toolkit").joinpath("data", "SphinGOlipID_MS1.csv")
+          library = pd.read_csv(ref, encoding="utf-8-sig")
+          assert len(library) == 79261 and not library.duplicated().any()
+          mass = library.loc[library.Name == "Cer(d34:1)", "Precursor m/z"].item()
+          peaks = pd.read_excel("targets.xlsx", sheet_name="annotations")
+          matches = pd.read_excel("targets.xlsx", sheet_name="spectrum_matches")
+          assert peaks.lipid_name.tolist() == ["Cer(d18:1/16:0)"]
+          assert abs(peaks.target_mz.item() - mass) < 0.00005
+          assert peaks.peak_area.item() > 0 and len(matches) == 2
+          assert set(matches.scan_id) == {"scan_42", "scan_45"}
+          '@ | python -I -
+      - name: Check the Windows launcher and bundled data
+        run: .\Start_SphinGOlipID.bat --check --msms-only
+      - name: Exercise automatic XCMS setup and peak detection
+        if: matrix.python == '3.13'
+        timeout-minutes: 25
+        run: .\Start_SphinGOlipID.bat --check
+      - name: Verify CAMERA intensity filtering with the installed wheel
+        if: matrix.python == '3.13'
+        shell: pwsh
+        run: |
+          @'
+          import numpy as np
+          from scripts.start_desktop import prepare_xcms
+          from sphingolipid_toolkit.camera import IsotopeScreen
+          prepare_xcms()
+          screen = IsotopeScreen()
+          for i, (mass, ratio) in enumerate([(810.6817, 0.45), (810.6817, 0.90), (1600, 1.20)]):
+              mz = np.array([mass, mass + 1.00335483507])
+              screen.add_scan((1., mz, np.array([100., ratio * 100.])), mz[1], 1, '+', [i])
+          assert set(screen.run()) == {0, 2}, screen.status
+          '@ | python -

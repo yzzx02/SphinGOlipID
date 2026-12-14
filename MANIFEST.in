@@ -1,0 +1,4 @@
+include requirements.txt Start_SphinGOlipID.bat
+include scripts/start_desktop.py scripts/prepare_xcms.R
+include docs/GUI_GUIDE.md examples/Cer_positive.mzML examples/MassHunter_Targets.csv
+prune tests
